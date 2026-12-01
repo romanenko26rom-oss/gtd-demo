@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="gtd-sunset" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c2ae8" />
+      <stop offset="52%" stop-color="#ff3b8d" />
+      <stop offset="100%" stop-color="#ffab40" />
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="10" fill="#0c0d1b" />
+  <rect
+    x="1.5"
+    y="1.5"
+    width="45"
+    height="45"
+    rx="8.5"
+    fill="none"
+    stroke="url(#gtd-sunset)"
+    stroke-width="2"
+    stroke-opacity="0.85"
+  />
+  <!-- Bold geometric G T D monogram (path-based so it renders identically everywhere) -->
+  <path
+    fill="url(#gtd-sunset)"
+    d="M12.5 14h4.2v4.1h-3.6c-1.8 0-2.6 1-2.6 3v5.8c0 2 .8 3 2.6 3h1.3v-4.2h-2.1v-3.5h5.8v11.3h-5.6c-4 0-6.1-2.4-6.1-6.8v-5.9c0-4.4 2.1-6.8 6.1-6.8Zm7.1 0h10.2v3.9h-3v15.6h-4.2V17.9h-3V14Zm11.7 0h5.4c4 0 6 2.4 6 6.8v5.9c0 4.4-2 6.8-6 6.8h-5.4V14Zm4.2 3.9v11.7h1.1c1.4 0 2-1 2-2.9v-5.9c0-1.9-.6-2.9-2-2.9h-1.1Z"
+  />
+</svg>
